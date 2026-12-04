@@ -23,7 +23,7 @@
 
 <!-- =================== CONFIGURAÇÃO DO SITE ===================
      Para trocar os links de compra, edite só as duas linhas
-     linkCheckout (R$ 69,99, todos os botões) e linkOferta (pop-up, desligado).
+     linkCheckout (todos os botões) e linkOferta (pop-up, desligado).
      ============================================================ -->
 <script>
 window.ABC_CONFIG = {
@@ -32,8 +32,8 @@ window.ABC_CONFIG = {
   "whatsapp": "https://wa.me/5511927401699?text=Oi%21%20Vim%20pelo%20site%20do%20ABC%20do%20Salgadeiro%20e%20quero%20tirar%20uma%20d%C3%BAvida.",
   "utmifyPixelId": "",
   "precoDe": 299.99,
-  "precoPor": 69.99,
-  "precoOferta": 69.99,
+  "precoPor": 97,
+  "precoOferta": 97,
   "ofertaAtiva": false,
   "segundosNoPreco": 2,
   "segundosNaWanessa": 7,
@@ -53,7 +53,7 @@ t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
 document,'script','https://connect.facebook.net/en_US/fbevents.js');
 fbq('init', '949834814787949');
 fbq('track', 'PageView');
-fbq('track', 'ViewContent', {content_name: 'ABC do Salgadeiro', content_type: 'product', currency: 'BRL', value: 69.99});
+fbq('track', 'ViewContent', {content_name: 'ABC do Salgadeiro', content_type: 'product', currency: 'BRL', value: 97});
 </script>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -200,7 +200,7 @@ a:focus-visible,summary:focus-visible{outline:2px solid #FFCB5C;outline-offset:4
 .ap-bandeja-leg{font-family:'Montserrat','Figtree',sans-serif;font-weight:900;font-size:15px;letter-spacing:.06em;text-transform:uppercase;color:#FFCB5C}
 .ap-cento-txt{position:relative;display:flex;flex-direction:column;align-items:flex-start;gap:20px;min-width:0}
 .ap-cento-a{margin:0;font-family:'Montserrat','Figtree',sans-serif;font-weight:900;text-transform:uppercase;font-size:clamp(30px,3.9vw,56px);line-height:1.04;color:#FFFFFF}
-.ap-cento-a mark{background:#FFB41D;color:#1C0708;padding:0 .16em;border-radius:10px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.ap-cento-a mark{background:#FFB41D;color:#1C0708;padding:0 .16em;border-radius:10px;-webkit-box-decoration-break:clone;box-decoration-break:clone;white-space:nowrap}
 .ap-cento-b{margin:0;font-family:'Playfair Display',Georgia,serif;font-style:italic;font-weight:900;font-size:clamp(36px,5vw,74px);line-height:1;color:#FFCB5C;text-shadow:0 0 34px rgba(255,140,40,.5)}
 .ap-carimbo{display:inline-flex;align-items:center;gap:10px;padding:8px 22px;border:4px solid #FFB41D;border-radius:14px;color:#FFB41D;font-family:'Montserrat','Figtree',sans-serif;font-weight:900;font-size:clamp(22px,2.6vw,34px);letter-spacing:.06em;text-transform:uppercase;transform:rotate(-8deg);opacity:0;box-shadow:0 0 0 2px rgba(255,180,29,.2),inset 0 0 0 2px rgba(255,180,29,.2)}
 .ap-cento.on .ap-carimbo{animation:apSelo .6s cubic-bezier(.3,1.6,.5,1) 1.5s both,apSeloLuz 2.4s ease-in-out 2.3s infinite}
@@ -966,15 +966,15 @@ details[open] .ap-ans{animation:apFade .35s ease both}
 </div>
 </section>
 
-<!-- O CURSO SE PAGA NO PRIMEIRO CENTO, COM A CALCULADORA -->
+<!-- EM QUANTOS CENTOS O CURSO SE PAGA (ACOMPANHA O PREÇO), COM A CALCULADORA -->
 <section class="ap-bf" data-ref="setBf">
 <div class="ap-bf-fogo" aria-hidden="true"></div>
 <div class="ap-brasas" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
 <div class="ap-wrap ap-bf-in">
 <div class="ap-conta-h">
 <span class="ap-conta-tag"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"></rect><path d="M9 7h6M9 12h.01M12 12h.01M15 12h.01M9 16h.01M12 16h.01M15 16h.01"></path></svg>A conta é simples</span>
-<h2 class="ap-conta-tit">O curso se paga no <em>primeiro cento</em></h2>
-<p class="ap-conta-sub">Um cento de salgados vendido já cobre o valor do ABC do Salgadeiro. E o acesso ao curso é pra sempre.</p>
+<h2 class="ap-conta-tit">O curso se paga no <em>segundo cento</em></h2>
+<p class="ap-conta-sub">Dois centos de salgados vendidos já cobrem o valor do ABC do Salgadeiro. E o acesso ao curso é pra sempre.</p>
 </div>
 <div class="ap-cento" data-bf="">
 <div class="ap-bandeja" role="img" aria-label="Uma bandeja com 100 coxinhas: um cento de salgados">
@@ -982,7 +982,7 @@ details[open] .ap-ans{animation:apFade .35s ease both}
 <span class="ap-bandeja-leg">100 salgados = 1 cento</span>
 </div>
 <div class="ap-cento-txt">
-<p class="ap-cento-a">Vendeu <mark>1 cento</mark> de salgados a <mark>R$ 80</mark>?</p>
+<p class="ap-cento-a">Vendeu <mark>2 centos</mark> de salgados a <mark>R$ 80</mark>?</p>
 <p class="ap-cento-b">Você já pagou o curso inteiro.</p>
 <span class="ap-carimbo" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"></path></svg>Curso pago</span>
 </div>
@@ -1003,7 +1003,7 @@ details[open] .ap-ans{animation:apFade .35s ease both}
 <div class="ap-calc-r" aria-live="polite">
 <div class="ap-calc-box"><span>Por semana</span><b data-calc="semana">R$ 400</b></div>
 <div class="ap-calc-box"><span>Por mês (4 semanas)</span><b data-calc="mes">R$ 1.600</b></div>
-<div class="ap-calc-box ap-calc-paga"><span>O curso se paga com</span><b data-calc="paga">1 cento</b></div>
+<div class="ap-calc-box ap-calc-paga"><span>O curso se paga com</span><b data-calc="paga">2 centos</b></div>
 <a class="ap-btn ap-comprar" href="#preco" data-checkout="principal" data-on-click="clicouCompra" style="display: inline-flex; align-items: center; justify-content: center; min-height: 62px; padding: 0 36px; background: #FFB41D; color: #1C0708; border-radius: 999px; font-weight: 900; font-size: 19px; text-decoration: none; box-shadow: 0 14px 34px -10px rgba(255,120,40,0.55)">COMPRAR AGORA</a>
 </div>
 </div>
@@ -1063,12 +1063,12 @@ details[open] .ap-ans{animation:apFade .35s ease both}
 </div>
 
 <div class="ap-preco3d" data-ref="setTilt" style="flex: 1 1 400px; max-width: 480px; min-width: 0; margin: 0 auto; background: #FFF3EA; color: #1C0708; border-radius: 30px; padding: 40px 32px 34px; box-sizing: border-box; display: flex; flex-direction: column; align-items: center; gap: 14px; text-align: center; box-shadow: 0 0 0 2px #FFB41D, 0 30px 80px -30px rgba(255,97,60,0.55)">
-<span style="display: inline-flex; align-items: center; gap: 8px; padding: 8px 16px; border-radius: 999px; background: #C2171F; color: #FFFFFF; font-size: 15px; font-weight: 800">Oferta especial · 76% off</span>
+<span style="display: inline-flex; align-items: center; gap: 8px; padding: 8px 16px; border-radius: 999px; background: #C2171F; color: #FFFFFF; font-size: 15px; font-weight: 800">Oferta especial · 67% off</span>
 <p style="margin: 6px 0 0; font-family: 'Playfair Display', Georgia, serif; font-weight: 800; font-size: 34px; line-height: 1; color: #6A2E22">de <span class="ap-strike">R$ 299,99</span></p>
 <p style="margin: 6px 0 0; font-size: 17px; font-weight: 700">por</p>
-<div class="ap-preco-num" style="white-space: nowrap; font-family: 'Playfair Display', Georgia, serif; font-weight: 900; font-size: clamp(68px, 9vw, 94px); line-height: 0.95; letter-spacing: -0.02em; color: #C2171F">R$ 69,99</div>
+<div class="ap-preco-num" style="white-space: nowrap; font-family: 'Playfair Display', Georgia, serif; font-weight: 900; font-size: clamp(68px, 9vw, 94px); line-height: 0.95; letter-spacing: -0.02em; color: #C2171F">R$ 97</div>
 <p style="margin: 0; font-size: 16px; color: #6A2E22">Pagamento único, sem mensalidade. Pix ou cartão.</p>
-<p style="margin: 0; font-size: 15px; font-weight: 700; color: #C2171F">Você economiza R$ 230</p>
+<p style="margin: 0; font-size: 15px; font-weight: 700; color: #C2171F">Você economiza R$ 202,99</p>
 <a class="ap-btn ap-comprar" href="#preco" data-checkout="principal" data-on-click="clicouCompra" style="display: flex; align-items: center; justify-content: center; width: 100%; min-height: 64px; margin-top: 8px; padding: 0 24px; box-sizing: border-box; background: linear-gradient(90deg, #C2171F, #E72F2D); color: #FFFFFF; border-radius: 999px; font-weight: 900; font-size: 21px; text-decoration: none; box-shadow: 0 14px 30px -12px rgba(194,23,31,0.7)">COMPRAR AGORA</a>
 <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 20px; margin-top: 8px; font-size: 14px; color: #6A2E22">
 <span style="display: inline-flex; align-items: center; gap: 6px"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"></rect><path d="M8 11V7a4 4 0 0 1 8 0v4"></path></svg>Compra segura pela Kiwify</span>
@@ -1197,7 +1197,7 @@ details[open] .ap-ans{animation:apFade .35s ease both}
 <div class="ap-wrap" style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 22px; text-align: center">
 <img width="1280" height="591" src="assets/img/logo-abc-do-salgadeiro.webp" alt="ABC do Salgadeiro, Wanessa Massafelli" loading="lazy" style="display: block; height: clamp(76px, 10vw, 120px); width: auto; filter: drop-shadow(0 8px 20px rgba(50,0,0,0.45))">
 <h2 style="margin: 0; font-family: 'Playfair Display', Georgia, serif; font-weight: 900; font-size: clamp(36px, 4.8vw, 64px); line-height: 1.02; letter-spacing: -0.015em; max-width: 14em; color: #FFFFFF">Sua modeladora não nasceu pra ficar parada</h2>
-<p style="margin: 0; max-width: 40em; font-size: 19px; color: #FFE9DC">Os 12 módulos e as 35 aulas do ABC do Salgadeiro de R$ 299,99 por R$ 69,99, pagamento único, com acesso vitalício, e-book e 7 dias de garantia.</p>
+<p style="margin: 0; max-width: 40em; font-size: 19px; color: #FFE9DC">Os 12 módulos e as 35 aulas do ABC do Salgadeiro de R$ 299,99 por R$ 97, pagamento único, com acesso vitalício, e-book e 7 dias de garantia.</p>
 <a class="ap-btn ap-comprar" href="#preco" data-checkout="principal" data-on-click="clicouCompra" style="display: inline-flex; align-items: center; justify-content: center; min-height: 64px; padding: 0 40px; background: #FFB41D; color: #1C0708; border-radius: 999px; font-weight: 900; font-size: 21px; text-decoration: none; box-shadow: 0 14px 34px -10px rgba(50,0,0,0.6)">COMPRAR AGORA</a>
 </div>
 </section>
@@ -1232,11 +1232,11 @@ details[open] .ap-ans{animation:apFade .35s ease both}
 <div class="ap-confete" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
 <button type="button" class="ap-x" data-on-click="fecharOferta" aria-label="Fechar" style="position: absolute; top: 12px; right: 12px; z-index: 2; width: 44px; height: 44px; border-radius: 50%; border: none; background: rgba(0,0,0,0.18); color: #FFFFFF; display: flex; align-items: center; justify-content: center; cursor: pointer"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"></path></svg></button>
 <span style="position: relative; display: inline-flex; padding: 6px 14px; border-radius: 999px; background: #FFB41D; color: #1C0708; font-family: 'Montserrat', 'Figtree', sans-serif; font-weight: 900; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase">Oferta especial</span>
-<div class="ap-mega" aria-hidden="true" style="position: relative"><span>76%</span><span class="ap-mega-off">OFF</span></div>
+<div class="ap-mega" aria-hidden="true" style="position: relative"><span>67%</span><span class="ap-mega-off">OFF</span></div>
 <h2 id="ap-oferta-titulo" style="position: relative; margin: 6px 0 0; font-family: 'Montserrat', 'Figtree', sans-serif; font-weight: 900; font-size: clamp(22px, 5.4vw, 28px); line-height: 1.1; text-transform: uppercase">Você ganhou um desconto especial</h2>
-<p style="position: relative; margin: 0; font-size: 16px; color: #FFE9DC">O ABC do Salgadeiro saiu por R$ 69,99 pra você colocar sua modeladora pra produzir hoje.</p>
+<p style="position: relative; margin: 0; font-size: 16px; color: #FFE9DC">O ABC do Salgadeiro saiu por R$ 97 pra você colocar sua modeladora pra produzir hoje.</p>
 <p style="position: relative; margin: 6px 0 0; font-family: 'Playfair Display', Georgia, serif; font-weight: 800; font-size: 22px; color: #FFE9DC">de <s style="text-decoration-color: #FFB41D; text-decoration-thickness: 3px">R$ 299,99</s> por apenas</p>
-<div style="position: relative; font-family: 'Montserrat', 'Figtree', sans-serif; font-weight: 900; font-size: 68px; line-height: 1; letter-spacing: -0.03em; color: #FFFFFF; text-shadow: 0 6px 0 #6A070C">R$ 69,99</div>
+<div style="position: relative; font-family: 'Montserrat', 'Figtree', sans-serif; font-weight: 900; font-size: 68px; line-height: 1; letter-spacing: -0.03em; color: #FFFFFF; text-shadow: 0 6px 0 #6A070C">R$ 97</div>
 <a class="ap-btn ap-comprar" href="#preco" data-checkout="oferta" data-on-click="clicouCompra" style="position: relative; display: flex; align-items: center; justify-content: center; width: 100%; min-height: 62px; margin-top: 8px; padding: 0 20px; box-sizing: border-box; background: #FFB41D; color: #1C0708; border-radius: 999px; font-family: 'Montserrat', 'Figtree', sans-serif; font-weight: 900; font-size: 18px; text-transform: uppercase; text-decoration: none; box-shadow: 0 14px 30px -10px rgba(0,0,0,0.6)">COMPRAR AGORA</a>
 <button type="button" class="ap-txt" data-on-click="fecharOferta" style="position: relative; min-height: 44px; padding: 0 8px; border: none; background: transparent; color: #FFE9DC; font-family: inherit; font-weight: 600; font-size: 15px; text-decoration: underline; text-underline-offset: 4px; cursor: pointer">Não, obrigado</button>
 <span style="position: relative; font-size: 13px; color: #FFE0D0">Pagamento único, sem mensalidade, com 7 dias de garantia.</span>
@@ -1387,7 +1387,7 @@ class Component extends DCLogic {
         const preco = q('preco');
         const qtd = q('qtd');
         if (!preco || !qtd) return;
-        const curso = Number(this.props.precoPor ?? 69.99) || 69.99;
+        const curso = Number(this.props.precoPor ?? 97) || 97;
         const rs = (n) => 'R$ ' + Math.round(n).toLocaleString('pt-BR');
         const centos = (n) => n + (n === 1 ? ' cento' : ' centos');
         const pinta = (inp) => {
@@ -1461,8 +1461,8 @@ class Component extends DCLogic {
   renderVals() {
     const st = this.state || {};
     const de = Number(this.props.precoDe ?? 299.99) || 299.99;
-    const por = Number(this.props.precoPor ?? 69.99) || 69.99;
-    const ofe = Number(this.props.precoOferta ?? 69.99) || 69.99;
+    const por = Number(this.props.precoPor ?? 97) || 97;
+    const ofe = Number(this.props.precoOferta ?? 97) || 97;
     const rs = (n) => {
       const v = Math.round(Number(n) * 100) / 100;
       const inteiro = Math.floor(v);
@@ -1470,6 +1470,16 @@ class Component extends DCLogic {
       return 'R$ ' + inteiro.toLocaleString('pt-BR') + (cent ? ',' + String(cent).padStart(2, '0') : '');
     };
     const pct = de > 0 ? Math.floor(((de - por) / de) * 100) : 0;
+    // a conta do cento: em quantos centos de R$ 80 (o cento de referência) o curso se paga
+    const centoRef = 80;
+    const nCentos = Math.max(1, Math.ceil(por / centoRef));
+    const ordinais = ['', 'primeiro', 'segundo', 'terceiro', 'quarto', 'quinto'];
+    const pagaOrdinal = (ordinais[nCentos] || nCentos + 'º') + ' cento';
+    const pagaQtd = nCentos + (nCentos === 1 ? ' cento' : ' centos');
+    const numeros = ['', 'Um', 'Dois', 'Três', 'Quatro', 'Cinco'];
+    const pagaSub = nCentos === 1
+      ? 'Um cento de salgados vendido já cobre o valor do ABC do Salgadeiro.'
+      : (numeros[nCentos] || nCentos) + ' centos de salgados vendidos já cobrem o valor do ABC do Salgadeiro.';
     const pctOferta = de > 0 ? Math.floor(((de - ofe) / de) * 100) : 0;
     const videoMp4 = (this.props.videoMp4 || '/_blob/9f08698b148a77b8444b5fe3934aea0c').trim();
     return {
@@ -1483,6 +1493,10 @@ class Component extends DCLogic {
       difOfertaTxt: rs(Math.max(0, por - ofe)),
       pctOfertaTxt: pctOferta + '%',
       selo: 'Oferta especial · ' + pct + '% off',
+      pagaOrdinal: pagaOrdinal,
+      pagaQtd: pagaQtd,
+      pagaSub: pagaSub,
+      centoRefTxt: rs(centoRef),
       bfOn: st.bf ? 'on' : '',
       linkCompra: (this.props.linkCheckout || '').trim() || 'https://pay.kiwify.com.br/NgDVqv5',
       linkOferta: (this.props.linkOferta || '').trim() || 'https://pay.kiwify.com.br/NgDVqv5',
