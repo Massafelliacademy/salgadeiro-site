@@ -2,6 +2,14 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
+<!-- Google tag (gtag.js) - Google Ads AW-16660615728 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-16660615728"></script>
+<script>
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+gtag('js',new Date());gtag('config','AW-16660615728');
+/* Google Ads: clique no botao de compra = conversao "Clique no checkout - ABC do Salgadeiro (site)" */
+document.addEventListener('click',function(e){var a=e.target&&e.target.closest&&e.target.closest('a[data-checkout],a[href*="pay.kiwify.com.br"]');if(a){gtag('event','conversion',{'send_to':'AW-16660615728/qYzuCLOY8cgdELCks4g-','transport_type':'beacon'});}},true);
+</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>ABC do Salgadeiro — Curso de salgados com a Wanessa Massafelli, para qualquer modeladora</title>
 <meta name="description" content="Não sabe mexer na sua modeladora? Método para qualquer modeladora do mercado, com a Wanessa Massafelli: massa, 11 aulas de recheio e modelagem, empanamento, congelamento, fritura, churros, como vender e tráfego pago. 12 módulos, 35 aulas e 7 dias de garantia.">
@@ -32,8 +40,8 @@ window.ABC_CONFIG = {
   "whatsapp": "https://wa.me/5511927401699?text=Oi%21%20Vim%20pelo%20site%20do%20ABC%20do%20Salgadeiro%20e%20quero%20tirar%20uma%20d%C3%BAvida.",
   "utmifyPixelId": "",
   "precoDe": 299.99,
-  "precoPor": 97,
-  "precoOferta": 97,
+  "precoPor": 67,
+  "precoOferta": 67,
   "ofertaAtiva": false,
   "segundosNoPreco": 2,
   "segundosNaWanessa": 7,
@@ -53,7 +61,7 @@ t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
 document,'script','https://connect.facebook.net/en_US/fbevents.js');
 fbq('init', '949834814787949');
 fbq('track', 'PageView');
-fbq('track', 'ViewContent', {content_name: 'ABC do Salgadeiro', content_type: 'product', currency: 'BRL', value: 97});
+fbq('track', 'ViewContent', {content_name: 'ABC do Salgadeiro', content_type: 'product', currency: 'BRL', value: 67});
 </script>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -509,6 +517,69 @@ details[open] .ap-ans{animation:apFade .35s ease both}
 }
 @media (prefers-reduced-motion: reduce){.ap-c3d{opacity:1}*,*::before,*::after{animation:none !important;transition:none !important}.ap-h1-b{clip-path:none}.ap-h1-b::after{transform:none}.ap-cox-grid i,.ap-carimbo,.ap-pct-in,.mq-cox{opacity:1}.ap-pct-in{transform:none}.mq-cox.c1{transform:translate(0,10px)}.mq-cox.c2{transform:translate(60px,10px)}.mq-cox.c3{transform:translate(120px,10px)}.mq-cox.c4{opacity:0}.ap-cine,.ap-blackout{display:none}}
 :where(img[width][height]){height:auto}.dc-if{display:contents}.dc-if[hidden]{display:none !important}html{scroll-behavior:smooth}@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
+/* ===== 26/12: mesmo site, com mais luz e movimento ===== */
+@property --lz{syntax:"<angle>";inherits:false;initial-value:0deg}
+@keyframes lzGira{to{--lz:360deg}}
+@keyframes lzRoda{to{rotate:360deg}}
+@keyframes lzAurora{0%{translate:-6% -4%;scale:1}50%{translate:7% 5%;scale:1.18}100%{translate:-6% -4%;scale:1}}
+@keyframes lzLinha{0%{background-position:-60% 0}100%{background-position:160% 0}}
+@keyframes lzFlut{0%,100%{translate:0 0}50%{translate:0 -10px}}
+.lz-raios{position:absolute;inset:-34%;border-radius:50%;background:repeating-conic-gradient(from 0deg,rgba(255,214,130,.34) 0deg 7deg,rgba(255,214,130,0) 15deg 24deg);-webkit-mask:radial-gradient(circle,#000 16%,rgba(0,0,0,.5) 40%,transparent 66%);mask:radial-gradient(circle,#000 16%,rgba(0,0,0,.5) 40%,transparent 66%);animation:lzRoda 70s linear infinite}
+.lz-raios-fim{inset:auto;left:50%;top:50%;width:1500px;height:1500px;margin:-750px 0 0 -750px;opacity:.75}
+.ap-hero-resto>.a-rise:nth-child(1){animation-delay:1.9s}.ap-hero-resto>.a-rise:nth-child(2){animation-delay:2.05s}.ap-hero-resto>.a-rise:nth-child(3){animation-delay:2.2s}
+/* fundo com luz passeando + fio de luz entre as seções */
+.lz-sec{position:relative;overflow:hidden;overflow:clip}
+.lz-sec>*{position:relative;z-index:1}
+.lz-sec::before{content:"";position:absolute;inset:-12%;z-index:0;pointer-events:none;background:radial-gradient(ellipse 34% 30% at 16% 24%,rgba(214,32,38,.5),rgba(214,32,38,0)),radial-gradient(ellipse 32% 34% at 86% 72%,rgba(255,128,40,.27),rgba(255,128,40,0)),radial-gradient(ellipse 26% 22% at 70% 10%,rgba(180,20,40,.36),rgba(180,20,40,0));animation:lzAurora 18s ease-in-out infinite}
+.lz-sec::after{content:"";position:absolute;left:0;right:0;top:0;height:2px;z-index:2;background:linear-gradient(90deg,rgba(255,180,29,0) 30%,#FFD98A 50%,rgba(255,180,29,0) 70%) 0 0/60% 100% no-repeat,rgba(255,140,60,.18);animation:lzLinha 5s linear infinite}
+/* moldura com luz correndo */
+.lz-borda{position:relative}
+.lz-borda::before{content:"";position:absolute;inset:0;z-index:4;padding:2.5px;border-radius:inherit;pointer-events:none;background:conic-gradient(from var(--lz),rgba(255,180,29,.28) 0 55%,#FF6A2A 70%,#FFE9A8 82%,#FFB41D 88%,rgba(255,180,29,.28) 100%);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0);animation:lzGira 5s linear infinite}
+.ap-preco3d.lz-borda::before{padding:4px;background:conic-gradient(from var(--lz),#FFB41D 0 50%,#E72F2D 68%,#FFF1C4 82%,#FFB41D 100%)}
+.lz-fora .lz-borda::before,.lz-borda.lz-fora::before{animation-play-state:paused}
+.ap-preco3d{box-shadow:0 0 0 2px #FFB41D,0 30px 80px -30px rgba(255,97,60,.55),0 0 90px rgba(255,150,50,.34)!important}
+.ap-vbox{box-shadow:0 0 70px rgba(255,140,50,.28),0 40px 90px -40px rgba(0,0,0,.9)}
+/* dores em cartões */
+.lz-dores{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.lz-dor{display:flex;flex-direction:column;gap:18px;justify-content:space-between;padding:28px 26px;border-radius:24px;background:linear-gradient(155deg,#5A1014 0%,#350A0D 52%,#22080A 100%);box-shadow:0 26px 50px -30px #000;transform:perspective(900px) rotateX(calc(var(--ry,0)*-7deg)) rotateY(calc(var(--rx,0)*8deg));transition:transform .2s ease-out,opacity .7s ease,translate .8s cubic-bezier(.2,.9,.25,1.1),scale .8s cubic-bezier(.2,.9,.25,1.1),rotate .8s ease}
+.lz-dor::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:radial-gradient(circle at var(--gx,50%) var(--gy,0%),rgba(255,214,140,.24),rgba(255,214,140,0) 52%);opacity:var(--on,0);transition:opacity .3s ease}
+.lz-dor>p:first-child{font-size:26px!important;line-height:1.16!important;color:#fff;text-wrap:balance}
+.lz-dor>p:last-child{padding-top:16px;border-top:1px solid rgba(255,180,29,.24)}
+.lz-cita{overflow:hidden;box-shadow:0 30px 70px -40px rgba(255,110,40,.6)!important;background:linear-gradient(120deg,#5E1115,#33090C)!important}
+.lz-gar{background:linear-gradient(110deg,#46100F,#24080A)}
+/* depoimentos */
+.ap-depo video,.ap-depo img,.ap-prints img{transition:scale .4s ease,box-shadow .4s ease}
+.ap-depo figure:hover :is(video,img),.ap-prints figure:hover img{scale:1.025;box-shadow:0 0 0 2px #FFB41D,0 26px 50px -20px rgba(255,120,40,.5)!important}
+/* perguntas */
+.lz-faq{display:flex;flex-direction:column;gap:12px}
+.lz-faq details{border-radius:18px;background:linear-gradient(110deg,#3B0D0F,#26090B);box-shadow:inset 0 0 0 1px rgba(255,180,29,.18);transition:box-shadow .3s ease,background .3s ease,opacity .7s ease,translate .7s ease,scale .7s ease,rotate .7s ease}
+.lz-faq details:hover,.lz-faq details[open]{box-shadow:inset 0 0 0 1.5px rgba(255,180,29,.75),0 18px 40px -26px rgba(255,120,40,.8)}
+.lz-faq .ap-q{padding:16px 22px}
+.lz-faq .ap-ans{margin:0;padding:0 22px 22px;max-width:54em}
+.lz-faq .ap-chev{box-sizing:content-box;padding:8px;border-radius:50%;background:rgba(255,180,29,.14)}
+.ap-stats>div{box-shadow:inset 0 0 0 1.5px rgba(255,180,29,.32)!important;background:linear-gradient(150deg,#4A0F12,#26090B)!important}
+/* entradas na rolagem (só com JavaScript) */
+.lz-w{display:inline-block;opacity:0;translate:0 .55em;rotate:x -70deg;transform-origin:50% 100%;transition:opacity .5s ease,translate .7s cubic-bezier(.2,.9,.25,1.2),rotate .7s cubic-bezier(.2,.9,.25,1.1);transition-delay:calc(var(--n)*55ms)}
+.lz-h{perspective:700px}
+.lz-h.lz-on .lz-w{opacity:1;translate:0 0;rotate:x 0deg}
+.lz-e{opacity:0;translate:0 46px;scale:.94;transition:opacity .7s ease,translate .8s cubic-bezier(.2,.9,.25,1.1),scale .8s cubic-bezier(.2,.9,.25,1.1);transition-delay:calc(var(--n,0)*80ms)}
+.lz-e.lz-esq{translate:-46px 0;scale:1}
+.lz-e.lz-on{opacity:1;translate:0 0;scale:1}
+.lz-pronto{transition-delay:0s!important}
+.lz-faiscas{position:fixed;inset:0;width:100%;height:100%;z-index:20;pointer-events:none}
+@media (max-width:900px){
+.lz-dores{grid-template-columns:repeat(2,minmax(0,1fr))}
+.ap-hero-foto::after{display:none}
+.ap-wan{-webkit-mask:linear-gradient(180deg,#000 60%,transparent 90%);mask:linear-gradient(180deg,#000 60%,transparent 90%)}
+}
+@media (max-width:900px){.ap-hero-resto>p{text-shadow:0 1px 8px rgba(60,4,8,.9),0 0 22px rgba(60,4,8,.7)}}
+@media (max-width:640px){
+.lz-dores{grid-template-columns:minmax(0,1fr);gap:14px}
+.lz-dor{padding:24px 22px;gap:14px}
+.lz-dor>p:first-child{font-size:24px!important}
+.lz-faq .ap-q{font-size:18px;padding:14px 18px}.lz-faq .ap-ans{padding:0 18px 20px}
+}
+@media (prefers-reduced-motion:reduce){.lz-raios,.lz-sec::before,.lz-sec::after,.lz-borda::before{animation:none!important}}
 </style>
 </head>
 <body>
@@ -553,6 +624,7 @@ details[open] .ap-ans{animation:apFade .35s ease both}
 </div>
 <div class="ap-hero-foto">
 <div class="ap-fx" aria-hidden="true">
+<div class="lz-raios"></div>
 <div class="ap-glow"></div>
 <div class="ap-disc"></div>
 <div class="ap-ring r2"></div>
@@ -626,10 +698,10 @@ details[open] .ap-ans{animation:apFade .35s ease both}
 </div>
 
 <!-- VÍDEO DE APRESENTAÇÃO (toca no próprio bloco) -->
-<section style="padding: 72px 0 96px">
+<section class="lz-sec" style="padding: 72px 0 96px">
 <div class="ap-wrap" style="display: flex; flex-direction: column; align-items: center; gap: 30px; text-align: center">
 <h2 style="margin: 0; font-family: 'Playfair Display', Georgia, serif; font-weight: 900; font-size: clamp(34px, 4.2vw, 56px); line-height: 1.05; letter-spacing: -0.015em; max-width: 16em">Veja o ABC do Salgadeiro por dentro, com a Wan</h2>
-<div class="ap-vbox" data-ref="setVidBox" data-on-click="toqueSom">
+<div class="ap-vbox lz-borda" data-ref="setVidBox" data-on-click="toqueSom">
 <video data-ref="setVideo" src="assets/video/apresentacao-abc-do-salgadeiro.mp4" poster="assets/img/capa-video.jpg" playsinline="" preload="metadata" data-on-ended="fimVideo" aria-label="Vídeo de apresentação do ABC do Salgadeiro com a Wanessa Massafelli"></video>
 <div class="dc-if" data-if="capaVideo" hidden>
 <button type="button" class="ap-vid" data-on-click="tocarComSom" aria-label="Assistir à apresentação do ABC do Salgadeiro, 1 minuto e 20 segundos" style="position: absolute; inset: 0; width: 100%; height: 100%; padding: 0; border: none; background: transparent; color: #FFF3EA; font-family: inherit; cursor: pointer; display: flex; flex-direction: column; align-items: center; justify-content: flex-end">
@@ -657,7 +729,7 @@ details[open] .ap-ans{animation:apFade .35s ease both}
 </section>
 
 <!-- QUALQUER MODELADORA: MÁQUINA ANIMADA -->
-<section style="background: #2B0A0B; padding: 96px 0">
+<section class="lz-sec" style="background: #2B0A0B; padding: 96px 0">
 <div class="ap-wrap ap-qm">
 <div style="display: flex; flex-direction: column; gap: 20px; min-width: 0">
 <span style="font-size: 14px; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: #FFCB5C">Método para qualquer modeladora do mercado</span>
@@ -671,7 +743,7 @@ details[open] .ap-ans{animation:apFade .35s ease both}
 <p style="margin: 0; font-size: 14px; color: #C9A497">Os ajustes e os acessórios mudam de marca pra marca. Siga também o manual da sua máquina.</p>
 <div><a class="ap-btn ap-comprar" href="#preco" data-checkout="principal" data-on-click="clicouCompra" style="display: inline-flex; align-items: center; justify-content: center; min-height: 60px; padding: 0 36px; background: #FFB41D; color: #1C0708; border-radius: 999px; font-weight: 900; font-size: 19px; text-decoration: none">COMPRAR AGORA</a></div>
 </div>
-<div class="ap-maq">
+<div class="ap-maq lz-borda">
 <ul class="ap-chips" aria-hidden="true">
 <li class="ap-chip">Massa no ponto</li>
 <li class="ap-chip">Bicos e mandíbulas</li>
@@ -712,34 +784,34 @@ details[open] .ap-ans{animation:apFade .35s ease both}
 </section>
 
 <!-- SOLUÇÕES PRA QUEM TEM MODELADORA -->
-<section style="padding: 96px 0">
+<section class="lz-sec" style="padding: 96px 0">
 <div class="ap-wrap" style="display: flex; flex-direction: column; gap: 44px">
 <div style="display: flex; flex-direction: column; gap: 14px; max-width: 760px">
 <h2 style="margin: 0; font-family: 'Playfair Display', Georgia, serif; font-weight: 900; font-size: clamp(34px, 4.2vw, 56px); line-height: 1.05; letter-spacing: -0.015em">Tem modeladora e passa por isso?</h2>
 <p style="margin: 0; color: #F2DCD0">Cada problema abaixo tem aula no ABC do Salgadeiro.</p>
 </div>
-<div style="display: flex; flex-direction: column">
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 10px 48px; padding: 26px 0; border-top: 1px solid #561818">
+<div class="lz-dores">
+<div class="lz-dor lz-borda" data-ref="setTilt">
 <p style="margin: 0; font-family: 'Playfair Display', Georgia, serif; font-weight: 700; font-size: 25px; line-height: 1.25">Máquina parada no canto da cozinha?</p>
 <p style="margin: 0; display: flex; gap: 12px; color: #F2DCD0"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#FFB41D" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 3px"><path d="M20 6 9 17l-5-5"></path></svg><span>O curso vai na ordem da produção, da massa à venda, pra sua modeladora voltar a trabalhar.</span></p>
 </div>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 10px 48px; padding: 26px 0; border-top: 1px solid #561818">
+<div class="lz-dor lz-borda" data-ref="setTilt">
 <p style="margin: 0; font-family: 'Playfair Display', Georgia, serif; font-weight: 700; font-size: 25px; line-height: 1.25">A massa não dá o ponto pra máquina?</p>
 <p style="margin: 0; display: flex; gap: 12px; color: #F2DCD0"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#FFB41D" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 3px"><path d="M20 6 9 17l-5-5"></path></svg><span>Um módulo de massas: a massa base, como produzir com economia e como esfriar a massa.</span></p>
 </div>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 10px 48px; padding: 26px 0; border-top: 1px solid #561818">
+<div class="lz-dor lz-borda" data-ref="setTilt">
 <p style="margin: 0; font-family: 'Playfair Display', Georgia, serif; font-weight: 700; font-size: 25px; line-height: 1.25">Não sabe quais salgados fazer?</p>
 <p style="margin: 0; display: flex; gap: 12px; color: #F2DCD0"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#FFB41D" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 3px"><path d="M20 6 9 17l-5-5"></path></svg><span>São 11 aulas de recheio e modelagem: bolinha de queijo, risoles, coxinha, bolinho de calabresa, enroladinho de salsicha, bolinho de carne, quibe e pastelzinho.</span></p>
 </div>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 10px 48px; padding: 26px 0; border-top: 1px solid #561818">
+<div class="lz-dor lz-borda" data-ref="setTilt">
 <p style="margin: 0; font-family: 'Playfair Display', Georgia, serif; font-weight: 700; font-size: 25px; line-height: 1.25">Não entende bicos, mandíbulas e o painel?</p>
 <p style="margin: 0; display: flex; gap: 12px; color: #F2DCD0"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#FFB41D" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 3px"><path d="M20 6 9 17l-5-5"></path></svg><span>Tem aulas de bicos, mandíbulas e painel de controle na Pop 4.0 e na Inox Supreme, pra você entender a lógica das peças.</span></p>
 </div>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 10px 48px; padding: 26px 0; border-top: 1px solid #561818">
+<div class="lz-dor lz-borda" data-ref="setTilt">
 <p style="margin: 0; font-family: 'Playfair Display', Georgia, serif; font-weight: 700; font-size: 25px; line-height: 1.25">Produz, mas não sabe empanar, congelar e fritar?</p>
 <p style="margin: 0; display: flex; gap: 12px; color: #F2DCD0"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#FFB41D" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 3px"><path d="M20 6 9 17l-5-5"></path></svg><span>Tem empanamento, congelamento e armazenamento, e fritura com os utensílios certos e as dicas da Wan.</span></p>
 </div>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 10px 48px; padding: 26px 0; border-top: 1px solid #561818; border-bottom: 1px solid #561818">
+<div class="lz-dor lz-borda" data-ref="setTilt">
 <p style="margin: 0; font-family: 'Playfair Display', Georgia, serif; font-weight: 700; font-size: 25px; line-height: 1.25">Produz, mas não consegue vender?</p>
 <p style="margin: 0; display: flex; gap: 12px; color: #F2DCD0"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#FFB41D" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 3px"><path d="M20 6 9 17l-5-5"></path></svg><span>Um módulo de como vender (vendas, redes sociais e precificação) e outro de tráfego pago, com anúncios e vendas pelo WhatsApp.</span></p>
 </div>
@@ -748,7 +820,7 @@ details[open] .ap-ans{animation:apFade .35s ease both}
 </section>
 
 <!-- MÓDULOS -->
-<section id="modulos" style="background: #2B0A0B; padding: 104px 0">
+<section class="lz-sec" id="modulos" style="background: #2B0A0B; padding: 104px 0">
 <div class="ap-wrap" style="display: flex; flex-direction: column; gap: 46px">
 <div style="display: flex; flex-direction: column; gap: 14px; max-width: 760px">
 <h2 style="margin: 0; font-family: 'Playfair Display', Georgia, serif; font-weight: 900; font-size: clamp(34px, 4.2vw, 56px); line-height: 1.05; letter-spacing: -0.015em">12 módulos, 35 aulas: do zero ao profissional</h2>
@@ -973,13 +1045,13 @@ details[open] .ap-ans{animation:apFade .35s ease both}
 </section>
 
 <!-- DEPOIMENTOS -->
-<section style="padding: 96px 0">
+<section class="lz-sec" style="padding: 96px 0">
 <div class="ap-wrap" style="display: flex; flex-direction: column; gap: 44px">
 <div style="display: flex; flex-direction: column; gap: 14px; max-width: 760px">
 <h2 style="margin: 0; font-family: 'Playfair Display', Georgia, serif; font-weight: 900; font-size: clamp(34px, 4.2vw, 56px); line-height: 1.05; letter-spacing: -0.015em">Quem aprendeu com a Wan, produz</h2>
 <p style="margin: 0; color: #F2DCD0">Alunos da Wanessa Massafelli mostrando a produção, direto da comunidade e do direct.</p>
 </div>
-<figure style="margin: 0; display: flex; flex-wrap: wrap; align-items: center; gap: 18px 32px; padding: clamp(24px, 3vw, 40px); border-radius: 26px; background: #3D0E10; box-shadow: inset 0 0 0 1.5px #FFB41D">
+<figure class="lz-cita lz-borda" style="margin: 0; display: flex; flex-wrap: wrap; align-items: center; gap: 18px 32px; padding: clamp(24px, 3vw, 40px); border-radius: 26px; background: #3D0E10; box-shadow: inset 0 0 0 1.5px #FFB41D">
 <svg width="64" height="64" viewBox="0 0 48 48" aria-hidden="true" style="flex: none"><path d="M8 36V24c0-8 4-13 12-15l2 4c-5 2-7 5-7 9h6v14zm20 0V24c0-8 4-13 12-15l2 4c-5 2-7 5-7 9h6v14z" fill="#FFB41D"></path></svg>
 <blockquote style="margin: 0; flex: 1 1 420px; min-width: 0">
 <p style="margin: 0; font-family: 'Playfair Display', Georgia, serif; font-style: italic; font-weight: 800; font-size: clamp(22px, 2.5vw, 32px); line-height: 1.3; color: #FFF3EA">“Minha máquina chegou só tem duas semanas… nunca tinha mexido com máquina de salgados… assisti bastante os curso, anotei em um caderno cada detalhe, e deu super certo.”</p>
@@ -1036,8 +1108,8 @@ details[open] .ap-ans{animation:apFade .35s ease both}
 <div class="ap-wrap ap-bf-in">
 <div class="ap-conta-h">
 <span class="ap-conta-tag"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"></rect><path d="M9 7h6M9 12h.01M12 12h.01M15 12h.01M9 16h.01M12 16h.01M15 16h.01"></path></svg>A conta é simples</span>
-<h2 class="ap-conta-tit">O curso se paga no <em>segundo cento</em></h2>
-<p class="ap-conta-sub">Dois centos de salgados vendidos já cobrem o valor do ABC do Salgadeiro. E o acesso ao curso é pra sempre.</p>
+<h2 class="ap-conta-tit">O curso se paga no <em>primeiro cento</em></h2>
+<p class="ap-conta-sub">Um cento de salgados vendido já cobre o valor do ABC do Salgadeiro. E o acesso ao curso é pra sempre.</p>
 </div>
 <div class="ap-cento" data-bf="">
 <div class="ap-bandeja" role="img" aria-label="Uma bandeja com 100 coxinhas: um cento de salgados">
@@ -1045,12 +1117,12 @@ details[open] .ap-ans{animation:apFade .35s ease both}
 <span class="ap-bandeja-leg">100 salgados = 1 cento</span>
 </div>
 <div class="ap-cento-txt">
-<p class="ap-cento-a">Vendeu <mark>2 centos</mark> de salgados a <mark>R$ 80</mark>?</p>
+<p class="ap-cento-a">Vendeu <mark>1 cento</mark> de salgados a <mark>R$ 80</mark>?</p>
 <p class="ap-cento-b">Você já pagou o curso inteiro.</p>
 <span class="ap-carimbo" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"></path></svg>Curso pago</span>
 </div>
 </div>
-<div class="ap-calc" data-ref="setCalc">
+<div class="ap-calc lz-borda" data-ref="setCalc">
 <div class="ap-calc-l">
 <h3 class="ap-calc-tit">Faça a conta com os seus números</h3>
 <div class="ap-calc-campo">
@@ -1066,7 +1138,7 @@ details[open] .ap-ans{animation:apFade .35s ease both}
 <div class="ap-calc-r" aria-live="polite">
 <div class="ap-calc-box"><span>Por semana</span><b data-calc="semana">R$ 400</b></div>
 <div class="ap-calc-box"><span>Por mês (4 semanas)</span><b data-calc="mes">R$ 1.600</b></div>
-<div class="ap-calc-box ap-calc-paga"><span>O curso se paga com</span><b data-calc="paga">2 centos</b></div>
+<div class="ap-calc-box ap-calc-paga"><span>O curso se paga com</span><b data-calc="paga">1 cento</b></div>
 <a class="ap-btn ap-comprar" href="#preco" data-checkout="principal" data-on-click="clicouCompra" style="display: inline-flex; align-items: center; justify-content: center; min-height: 62px; padding: 0 36px; background: #FFB41D; color: #1C0708; border-radius: 999px; font-weight: 900; font-size: 19px; text-decoration: none; box-shadow: 0 14px 34px -10px rgba(255,120,40,0.55)">COMPRAR AGORA</a>
 </div>
 </div>
@@ -1100,11 +1172,11 @@ details[open] .ap-ans{animation:apFade .35s ease both}
 </div>
 
 <!-- PREÇO -->
-<section id="preco" data-ref="setPreco" style="background: #2B0A0B; padding: 96px 0">
+<section class="lz-sec" id="preco" data-ref="setPreco" style="background: #2B0A0B; padding: 96px 0">
 <div class="ap-wrap" style="display: flex; flex-wrap: wrap; gap: 56px; align-items: center">
 <div style="flex: 1 1 440px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
 <h2 style="margin: 0; font-family: 'Playfair Display', Georgia, serif; font-weight: 900; font-size: clamp(34px, 4.2vw, 56px); line-height: 1.05; letter-spacing: -0.015em">Tudo o que você leva no ABC do Salgadeiro</h2>
-<ul style="margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px 24px">
+<ul class="lz-leva" style="margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px 24px">
 <li style="display: flex; gap: 10px; align-items: flex-start"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#FFB41D" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 2px"><path d="M20 6 9 17l-5-5"></path></svg>Apresentação do curso</li>
 <li style="display: flex; gap: 10px; align-items: flex-start"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#FFB41D" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 2px"><path d="M20 6 9 17l-5-5"></path></svg>Massas</li>
 <li style="display: flex; gap: 10px; align-items: flex-start"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#FFB41D" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 2px"><path d="M20 6 9 17l-5-5"></path></svg>Recheios e modelagem (11 aulas)</li>
@@ -1128,13 +1200,13 @@ details[open] .ap-ans{animation:apFade .35s ease both}
 </div>
 </div>
 
-<div class="ap-preco3d" data-ref="setTilt" style="flex: 1 1 400px; max-width: 480px; min-width: 0; margin: 0 auto; background: #FFF3EA; color: #1C0708; border-radius: 30px; padding: 40px 32px 34px; box-sizing: border-box; display: flex; flex-direction: column; align-items: center; gap: 14px; text-align: center; box-shadow: 0 0 0 2px #FFB41D, 0 30px 80px -30px rgba(255,97,60,0.55)">
-<span style="display: inline-flex; align-items: center; gap: 8px; padding: 8px 16px; border-radius: 999px; background: #C2171F; color: #FFFFFF; font-size: 15px; font-weight: 800">Oferta especial · 67% off</span>
+<div class="ap-preco3d lz-borda" data-ref="setTilt" style="flex: 1 1 400px; max-width: 480px; min-width: 0; margin: 0 auto; background: #FFF3EA; color: #1C0708; border-radius: 30px; padding: 40px 32px 34px; box-sizing: border-box; display: flex; flex-direction: column; align-items: center; gap: 14px; text-align: center; box-shadow: 0 0 0 2px #FFB41D, 0 30px 80px -30px rgba(255,97,60,0.55)">
+<span style="display: inline-flex; align-items: center; gap: 8px; padding: 8px 16px; border-radius: 999px; background: #C2171F; color: #FFFFFF; font-size: 15px; font-weight: 800">Oferta especial · 77% off</span>
 <p style="margin: 6px 0 0; font-family: 'Playfair Display', Georgia, serif; font-weight: 800; font-size: 34px; line-height: 1; color: #6A2E22">de <span class="ap-strike">R$ 299,99</span></p>
 <p style="margin: 6px 0 0; font-size: 17px; font-weight: 700">por</p>
-<div class="ap-preco-num" style="white-space: nowrap; font-family: 'Playfair Display', Georgia, serif; font-weight: 900; font-size: clamp(68px, 9vw, 94px); line-height: 0.95; letter-spacing: -0.02em; color: #C2171F">R$ 97</div>
+<div class="ap-preco-num" style="white-space: nowrap; font-family: 'Playfair Display', Georgia, serif; font-weight: 900; font-size: clamp(68px, 9vw, 94px); line-height: 0.95; letter-spacing: -0.02em; color: #C2171F">R$ 67</div>
 <p style="margin: 0; font-size: 16px; color: #6A2E22">Pagamento único, sem mensalidade. Pix ou cartão.</p>
-<p style="margin: 0; font-size: 15px; font-weight: 700; color: #C2171F">Você economiza R$ 202,99</p>
+<p style="margin: 0; font-size: 15px; font-weight: 700; color: #C2171F">Você economiza R$ 232,99</p>
 <a class="ap-btn ap-comprar" href="#preco" data-checkout="principal" data-on-click="clicouCompra" style="display: flex; align-items: center; justify-content: center; width: 100%; min-height: 64px; margin-top: 8px; padding: 0 24px; box-sizing: border-box; background: linear-gradient(90deg, #C2171F, #E72F2D); color: #FFFFFF; border-radius: 999px; font-weight: 900; font-size: 21px; text-decoration: none; box-shadow: 0 14px 30px -12px rgba(194,23,31,0.7)">COMPRAR AGORA</a>
 <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 20px; margin-top: 8px; font-size: 14px; color: #6A2E22">
 <span style="display: inline-flex; align-items: center; gap: 6px"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"></rect><path d="M8 11V7a4 4 0 0 1 8 0v4"></path></svg>Compra segura pela Kiwify</span>
@@ -1146,7 +1218,7 @@ details[open] .ap-ans{animation:apFade .35s ease both}
 
 <!-- GARANTIA -->
 <section class="ap-wrap" style="padding-top: 72px">
-<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 24px 32px; padding: 32px; border: 1px solid #561818; border-radius: 26px">
+<div class="lz-gar lz-borda" style="display: flex; flex-wrap: wrap; align-items: center; gap: 24px 32px; padding: 32px; border-radius: 26px">
 <div class="ap-moeda"><div class="ap-moeda-in"><div class="ap-moeda-f"><span style="font-family: 'Playfair Display', Georgia, serif; font-weight: 900; font-size: 40px; line-height: 1">7</span><span style="font-size: 13px; font-weight: 800">dias</span></div><div class="ap-moeda-f ap-moeda-v" aria-hidden="true"><svg width="46" height="46" viewBox="0 0 24 24" fill="none" stroke="#3A1400" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"></path><path d="m9 12 2 2 4-4"></path></svg></div></div></div>
 <div style="flex: 1 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 6px">
 <h3 style="margin: 0; font-family: 'Playfair Display', Georgia, serif; font-weight: 800; font-size: 26px">Garantia incondicional de 7 dias</h3>
@@ -1169,7 +1241,7 @@ details[open] .ap-ans{animation:apFade .35s ease both}
 </section>
 
 <!-- QUEM É A WANESSA -->
-<section id="wanessa" data-ref="setQuem" style="padding: 104px 0">
+<section class="lz-sec" id="wanessa" data-ref="setQuem" style="padding: 104px 0">
 <div class="ap-wrap" style="display: flex; flex-wrap: wrap; align-items: center; gap: 56px">
 <figure style="margin: 0; flex: 1 1 360px; max-width: 460px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
 <div style="position: relative; padding-bottom: 64px">
@@ -1208,48 +1280,48 @@ details[open] .ap-ans{animation:apFade .35s ease both}
 <!-- FAQ -->
 <section class="ap-wrap" style="padding-top: 24px; padding-bottom: 104px; display: flex; flex-direction: column; gap: 36px">
 <h2 style="margin: 0; font-family: 'Playfair Display', Georgia, serif; font-weight: 900; font-size: clamp(34px, 4.2vw, 56px); line-height: 1.05; letter-spacing: -0.015em">Perguntas frequentes</h2>
-<div style="display: flex; flex-direction: column; border-top: 1px solid #561818; max-width: 880px">
-<details style="border-bottom: 1px solid #561818">
+<div class="lz-faq">
+<details>
 <summary class="ap-q">Serve pra qualquer modeladora?<svg class="ap-chev" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#FFB41D" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg></summary>
 <p class="ap-ans">Serve. A base (massa, recheio, modelagem, empanamento, congelamento e fritura) é a mesma em qualquer marca, e o curso ainda tem aulas da Pop 4.0 e da Inox Supreme sobre bicos, mandíbulas e painel. Os ajustes e os acessórios mudam de máquina pra máquina, então siga também o manual do fabricante.</p>
 </details>
-<details style="border-bottom: 1px solid #561818">
+<details>
 <summary class="ap-q">Preciso ter modeladora?<svg class="ap-chev" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#FFB41D" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg></summary>
 <p class="ap-ans">Não. O curso também serve pra quem produz na mão.</p>
 </details>
-<details style="border-bottom: 1px solid #561818">
+<details>
 <summary class="ap-q">Nunca fiz salgado. Consigo começar do zero?<svg class="ap-chev" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#FFB41D" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg></summary>
 <p class="ap-ans">Consegue. O curso vai na ordem da produção: massa, recheio e modelagem, empanamento, congelamento, fritura e venda.</p>
 </details>
-<details style="border-bottom: 1px solid #561818">
+<details>
 <summary class="ap-q">Já faço salgados. Vale a pena?<svg class="ap-chev" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#FFB41D" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg></summary>
 <p class="ap-ans">Vale, pra revisar e melhorar o seu processo, e pra aprender a parte de venda: precificação, redes sociais e tráfego pago.</p>
 </details>
-<details style="border-bottom: 1px solid #561818">
+<details>
 <summary class="ap-q">Como recebo o acesso?<svg class="ap-chev" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#FFB41D" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg></summary>
 <p class="ap-ans">Por e-mail. Assim que o pagamento é aprovado, a Kiwify envia o acesso pro e-mail usado na compra. Confira também a caixa de spam. No Pix a aprovação é na hora.</p>
 </details>
-<details style="border-bottom: 1px solid #561818">
+<details>
 <summary class="ap-q">Como abro o e-book?<svg class="ap-chev" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#FFB41D" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg></summary>
 <p class="ap-ans">Com o mesmo e-mail que você usou na compra do curso. A senha do e-book é o seu e-mail.</p>
 </details>
-<details style="border-bottom: 1px solid #561818">
+<details>
 <summary class="ap-q">Tem grupo de alunos?<svg class="ap-chev" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#FFB41D" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg></summary>
 <p class="ap-ans">Tem. O ABC do Salgadeiro tem uma comunidade no WhatsApp só para alunos do curso.</p>
 </details>
-<details style="border-bottom: 1px solid #561818">
+<details>
 <summary class="ap-q">Tem mensalidade ou prazo pra assistir?<svg class="ap-chev" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#FFB41D" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg></summary>
 <p class="ap-ans">Não. É pagamento único e o acesso é vitalício.</p>
 </details>
-<details style="border-bottom: 1px solid #561818">
+<details>
 <summary class="ap-q">Posso pagar parcelado?<svg class="ap-chev" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#FFB41D" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg></summary>
 <p class="ap-ans">Sim, no cartão de crédito. Se preferir o Pix, o acesso chega no seu e-mail na hora.</p>
 </details>
-<details style="border-bottom: 1px solid #561818">
+<details>
 <summary class="ap-q">Tenho dúvida antes de comprar. Com quem eu falo?<svg class="ap-chev" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#FFB41D" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg></summary>
 <p class="ap-ans">Com a nossa equipe no WhatsApp. É só tocar no botão verde no canto da tela ou <a href="https://wa.me/5511927401699?text=Oi%21%20Vim%20pelo%20site%20do%20ABC%20do%20Salgadeiro%20e%20quero%20tirar%20uma%20d%C3%BAvida." target="_blank" rel="noopener" style="color: #FFCB5C">chamar aqui</a>.</p>
 </details>
-<details style="border-bottom: 1px solid #561818">
+<details>
 <summary class="ap-q">E se eu não gostar?<svg class="ap-chev" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#FFB41D" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg></summary>
 <p class="ap-ans">Você tem 7 dias de garantia. Pediu o reembolso dentro do prazo, devolvemos 100% do valor.</p>
 </details>
@@ -1258,6 +1330,7 @@ details[open] .ap-ans{animation:apFade .35s ease both}
 
 <!-- FIM DO SITE: CTA FINAL -->
 <section style="position: relative; overflow: hidden; background: linear-gradient(160deg, #7A0910 0%, #C2171F 50%, #E72F2D 100%); padding: 96px 0">
+<div class="lz-raios lz-raios-fim" aria-hidden="true"></div>
 <div aria-hidden="true" style="position: absolute; left: 50%; top: 50%; width: 900px; aspect-ratio: 1; transform: translate(-50%, -50%); pointer-events: none">
 <div class="ap-disc" style="opacity: 0.55"></div>
 <div class="ap-ring r1"></div>
@@ -1267,7 +1340,7 @@ details[open] .ap-ans{animation:apFade .35s ease both}
 <div class="ap-wrap" style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 22px; text-align: center">
 <img width="1280" height="591" src="assets/img/logo-abc-do-salgadeiro.webp" alt="ABC do Salgadeiro, Wanessa Massafelli" loading="lazy" style="display: block; height: clamp(76px, 10vw, 120px); width: auto; filter: drop-shadow(0 8px 20px rgba(50,0,0,0.45))">
 <h2 style="margin: 0; font-family: 'Playfair Display', Georgia, serif; font-weight: 900; font-size: clamp(36px, 4.8vw, 64px); line-height: 1.02; letter-spacing: -0.015em; max-width: 14em; color: #FFFFFF">Sua modeladora não nasceu pra ficar parada</h2>
-<p style="margin: 0; max-width: 40em; font-size: 19px; color: #FFE9DC">Os 12 módulos e as 35 aulas do ABC do Salgadeiro de R$ 299,99 por R$ 97, pagamento único, com acesso vitalício, e-book, comunidade de alunos no WhatsApp e 7 dias de garantia.</p>
+<p style="margin: 0; max-width: 40em; font-size: 19px; color: #FFE9DC">Os 12 módulos e as 35 aulas do ABC do Salgadeiro de R$ 299,99 por R$ 67, pagamento único, com acesso vitalício, e-book, comunidade de alunos no WhatsApp e 7 dias de garantia.</p>
 <a class="ap-btn ap-comprar" href="#preco" data-checkout="principal" data-on-click="clicouCompra" style="display: inline-flex; align-items: center; justify-content: center; min-height: 64px; padding: 0 40px; background: #FFB41D; color: #1C0708; border-radius: 999px; font-weight: 900; font-size: 21px; text-decoration: none; box-shadow: 0 14px 34px -10px rgba(50,0,0,0.6)">COMPRAR AGORA</a>
 </div>
 </section>
@@ -1302,11 +1375,11 @@ details[open] .ap-ans{animation:apFade .35s ease both}
 <div class="ap-confete" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
 <button type="button" class="ap-x" data-on-click="fecharOferta" aria-label="Fechar" style="position: absolute; top: 12px; right: 12px; z-index: 2; width: 44px; height: 44px; border-radius: 50%; border: none; background: rgba(0,0,0,0.18); color: #FFFFFF; display: flex; align-items: center; justify-content: center; cursor: pointer"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"></path></svg></button>
 <span style="position: relative; display: inline-flex; padding: 6px 14px; border-radius: 999px; background: #FFB41D; color: #1C0708; font-family: 'Montserrat', 'Figtree', sans-serif; font-weight: 900; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase">Oferta especial</span>
-<div class="ap-mega" aria-hidden="true" style="position: relative"><span>67%</span><span class="ap-mega-off">OFF</span></div>
+<div class="ap-mega" aria-hidden="true" style="position: relative"><span>77%</span><span class="ap-mega-off">OFF</span></div>
 <h2 id="ap-oferta-titulo" style="position: relative; margin: 6px 0 0; font-family: 'Montserrat', 'Figtree', sans-serif; font-weight: 900; font-size: clamp(22px, 5.4vw, 28px); line-height: 1.1; text-transform: uppercase">Você ganhou um desconto especial</h2>
-<p style="position: relative; margin: 0; font-size: 16px; color: #FFE9DC">O ABC do Salgadeiro saiu por R$ 97 pra você colocar sua modeladora pra produzir hoje.</p>
+<p style="position: relative; margin: 0; font-size: 16px; color: #FFE9DC">O ABC do Salgadeiro saiu por R$ 67 pra você colocar sua modeladora pra produzir hoje.</p>
 <p style="position: relative; margin: 6px 0 0; font-family: 'Playfair Display', Georgia, serif; font-weight: 800; font-size: 22px; color: #FFE9DC">de <s style="text-decoration-color: #FFB41D; text-decoration-thickness: 3px">R$ 299,99</s> por apenas</p>
-<div style="position: relative; font-family: 'Montserrat', 'Figtree', sans-serif; font-weight: 900; font-size: 68px; line-height: 1; letter-spacing: -0.03em; color: #FFFFFF; text-shadow: 0 6px 0 #6A070C">R$ 97</div>
+<div style="position: relative; font-family: 'Montserrat', 'Figtree', sans-serif; font-weight: 900; font-size: 68px; line-height: 1; letter-spacing: -0.03em; color: #FFFFFF; text-shadow: 0 6px 0 #6A070C">R$ 67</div>
 <a class="ap-btn ap-comprar" href="#preco" data-checkout="oferta" data-on-click="clicouCompra" style="position: relative; display: flex; align-items: center; justify-content: center; width: 100%; min-height: 62px; margin-top: 8px; padding: 0 20px; box-sizing: border-box; background: #FFB41D; color: #1C0708; border-radius: 999px; font-family: 'Montserrat', 'Figtree', sans-serif; font-weight: 900; font-size: 18px; text-transform: uppercase; text-decoration: none; box-shadow: 0 14px 30px -10px rgba(0,0,0,0.6)">COMPRAR AGORA</a>
 <button type="button" class="ap-txt" data-on-click="fecharOferta" style="position: relative; min-height: 44px; padding: 0 8px; border: none; background: transparent; color: #FFE9DC; font-family: inherit; font-weight: 600; font-size: 15px; text-decoration: underline; text-underline-offset: 4px; cursor: pointer">Não, obrigado</button>
 <span style="position: relative; font-size: 13px; color: #FFE0D0">Pagamento único, sem mensalidade, com 7 dias de garantia.</span>
@@ -1457,7 +1530,7 @@ class Component extends DCLogic {
         const preco = q('preco');
         const qtd = q('qtd');
         if (!preco || !qtd) return;
-        const curso = Number(this.props.precoPor ?? 97) || 97;
+        const curso = Number(this.props.precoPor ?? 67) || 67;
         const rs = (n) => 'R$ ' + Math.round(n).toLocaleString('pt-BR');
         const centos = (n) => n + (n === 1 ? ' cento' : ' centos');
         const pinta = (inp) => {
@@ -1531,8 +1604,8 @@ class Component extends DCLogic {
   renderVals() {
     const st = this.state || {};
     const de = Number(this.props.precoDe ?? 299.99) || 299.99;
-    const por = Number(this.props.precoPor ?? 97) || 97;
-    const ofe = Number(this.props.precoOferta ?? 97) || 97;
+    const por = Number(this.props.precoPor ?? 67) || 67;
+    const ofe = Number(this.props.precoOferta ?? 67) || 67;
     const rs = (n) => {
       const v = Math.round(Number(n) * 100) / 100;
       const inteiro = Math.floor(v);
@@ -1600,6 +1673,88 @@ function dcRender() {
   });
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && dcC.state.oferta) H.fecharOferta(); });
   dcRender();
+})();
+</script>
+<script>
+/* 26/12: entradas na rolagem, números que contam e faíscas. Sem isto a página aparece inteira do mesmo jeito. */
+(function () {
+  if (!window.IntersectionObserver || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var $ = function (q) { return Array.prototype.slice.call(document.querySelectorAll(q)); };
+  var peq = innerWidth < 760;
+  // títulos: uma palavra de cada vez
+  $('h2').forEach(function (h) {
+    var n = 0;
+    (function anda(no) {
+      Array.prototype.slice.call(no.childNodes).forEach(function (f) {
+        if (f.nodeType === 1) {
+          if (getComputedStyle(f).webkitTextFillColor === 'rgba(0, 0, 0, 0)' || /text/.test(getComputedStyle(f).webkitBackgroundClip || '')) { var u = document.createElement('span'); u.className = 'lz-w'; u.style.setProperty('--n', n++); no.replaceChild(u, f); u.appendChild(f); }
+          else anda(f);
+          return;
+        }
+        if (f.nodeType !== 3 || !f.data.trim()) return;
+        var frag = document.createDocumentFragment();
+        f.data.split(/(\s+)/).forEach(function (p) {
+          if (!p) return;
+          if (!p.trim()) { frag.appendChild(document.createTextNode(' ')); return; }
+          var w = document.createElement('span'); w.className = 'lz-w'; w.style.setProperty('--n', n++); w.textContent = p; frag.appendChild(w);
+        });
+        no.replaceChild(frag, f);
+      });
+    })(h);
+    h.classList.add('lz-h');
+  });
+  // blocos
+  [['.lz-dor', 3], ['.lz-cita', 1], ['.ap-depo>figure', 4], ['.ap-prints>figure', 1], ['.lz-gar', 1], ['.lz-faq>details', 1], ['.ap-stats>div', 3], ['.ap-maq', 1], ['.ap-vbox', 1]].forEach(function (g) {
+    $(g[0]).forEach(function (e, i) { e.classList.add('lz-e'); e.style.setProperty('--n', i % g[1]); });
+  });
+  $('.lz-leva>li, #wanessa ul>li').forEach(function (e, i) { e.classList.add('lz-e', 'lz-esq'); e.style.setProperty('--n', i % 6); });
+  var ob = new IntersectionObserver(function (es) {
+    es.forEach(function (e) {
+      if (!e.isIntersecting && e.boundingClientRect.top > 0) return;
+      ob.unobserve(e.target); e.target.classList.add('lz-on');
+      setTimeout(function () { e.target.classList.add('lz-pronto'); }, 1500);
+    });
+  }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
+  $('.lz-h, .lz-e').forEach(function (e) { ob.observe(e); });
+  // as luzes das molduras param fora da tela
+  var fora = new IntersectionObserver(function (es) { es.forEach(function (e) { e.target.classList.toggle('lz-fora', !e.isIntersecting); }); }, { rootMargin: '80px' });
+  $('.lz-borda').forEach(function (e) { fora.observe(e); });
+  // números
+  function conta(el, de, ate, pre, pos, ms) {
+    var fim = el.textContent, t0 = 0;
+    requestAnimationFrame(function q(t) {
+      t0 = t0 || t; var k = Math.min(1, (t - t0) / ms), e = 1 - Math.pow(1 - k, 4);
+      el.textContent = k < 1 ? pre + Math.round(de + (ate - de) * e) + pos : fim;
+      if (k < 1) requestAnimationFrame(q);
+    });
+  }
+  var num = new IntersectionObserver(function (es) {
+    es.forEach(function (e) {
+      if (!e.isIntersecting) return; num.unobserve(e.target); var el = e.target, m = el.textContent.match(/^(\D*)(\d+)(.*)$/); if (!m) return;
+      if (el.classList.contains('ap-preco-num')) { conta(el, 299, +m[2], m[1], m[3], 1500); setTimeout(function () { estoura(el); }, 1350); }
+      else conta(el, 0, +m[2], m[1], m[3], 1600);
+    });
+  }, { threshold: 0.7 });
+  $('.ap-stats>div>span:first-child, .ap-preco-num').forEach(function (e) { num.observe(e); });
+  // faíscas subindo na página toda; correm junto com a rolagem
+  var c = document.createElement('canvas'), x = c.getContext('2d'); c.className = 'lz-faiscas'; c.setAttribute('aria-hidden', 'true'); document.body.appendChild(c);
+  var L = 0, A = 0, P = [], X = [], ys = scrollY, vs = 0, ult = 0, br = document.createElement('canvas'); br.width = br.height = 32;
+  var bx = br.getContext('2d'), gr = bx.createRadialGradient(16, 16, 0, 16, 16, 16); gr.addColorStop(0, '#FFF3C8'); gr.addColorStop(0.22, 'rgba(255,196,84,.95)'); gr.addColorStop(0.5, 'rgba(255,120,40,.3)'); gr.addColorStop(1, 'rgba(255,90,30,0)'); bx.fillStyle = gr; bx.fillRect(0, 0, 32, 32);
+  function mede() { L = c.width = innerWidth; A = c.height = innerHeight; } mede(); addEventListener('resize', mede);
+  function r(a, b) { return a + Math.random() * (b - a); }
+  for (var i = 0; i < (peq ? 20 : 44); i++) P.push({ x: Math.random(), y: r(0, 1), v: r(14, 46), t: r(5, 15), f: r(0, 6), p: r(0.3, 1) });
+  function estoura(el) { var q = el.getBoundingClientRect(); for (var i = 0; i < (peq ? 46 : 90); i++) { var a = r(0, 6.28), v = r(120, 520); X.push({ x: q.left + q.width / 2, y: q.top + q.height / 2, vx: Math.cos(a) * v, vy: Math.sin(a) * v - 160, d: r(0.7, 1.5), i: 0, t: r(8, 20) }); } }
+  requestAnimationFrame(function q(ms) {
+    requestAnimationFrame(q);
+    var t = ms / 1000, dt = Math.min(0.05, t - ult); ult = t; if (document.hidden) return;
+    vs += ((scrollY - ys) - vs) * 0.25; ys = scrollY; x.clearRect(0, 0, L, A);
+    P.forEach(function (p) {
+      p.y -= (p.v * dt + vs * 0.35 * p.p) / A; if (p.y < -0.05) { p.y = 1.04; p.x = Math.random(); } else if (p.y > 1.06) p.y = -0.04;
+      var s = p.t * (0.75 + 0.25 * Math.sin(t * 3 + p.f)), h = s * (1 + Math.min(4, Math.abs(vs) * 0.05));
+      x.globalAlpha = 0.28 + 0.5 * p.p * (0.5 + 0.5 * Math.sin(t * 1.7 + p.f)); x.drawImage(br, p.x * L + Math.sin(t * 0.8 + p.f) * 22 - s / 2, p.y * A - h / 2, s, h);
+    });
+    X = X.filter(function (p) { p.i += dt; if (p.i > p.d) return false; p.vy += 560 * dt; p.x += p.vx * dt; p.y += p.vy * dt; x.globalAlpha = 1 - p.i / p.d; x.drawImage(br, p.x - p.t / 2, p.y - p.t / 2, p.t, p.t); return true; });
+  });
 })();
 </script>
 </body>
